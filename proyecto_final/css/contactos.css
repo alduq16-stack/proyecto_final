@@ -1,0 +1,18 @@
+input{
+    border: 1px solid #000000;
+    border-radius: 5px;
+    padding: 10px;
+    outline: none;
+    width: 100%;
+    transition: border-color 0.3s;
+}
+.input-error{
+    border: 2px solid red;
+}
+
+.error{
+    color: red;
+    font-size: 0.8rem;
+    margin-top: 5px;
+    display: block;
+}

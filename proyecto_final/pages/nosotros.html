@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Acme&family=Caveat:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/estilos.css">    
+    <title>Alejandro´s Dev</title>
+    <!-- comentarios -->
+
+</head>
+
+<body class="pt-16 md:pt-20">
+
+    
+    <nav class="bg-white  fixed w-full z-50 top-0 start-0 h-16 md:h-20 border-default mi-fuente">
+        <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+        <a href="/index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
+            <img src='https://i.postimg.cc/Pppgw48R/icono-libroteca.png' height="45" width="45" alt="Flowbite Logo" />
+            <span class="self-center text-xl text-heading font-semibold whitespace-nowrap">Develop</span>
+        </a>
+        
+        <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-default" aria-expanded="false">
+            <span class="sr-only">Open main menu</span>
+            <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+        </button>
+        <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+        <ul class="z-50 font-medium flex flex-col p-4 md:p-0 mt-4  border-default rounded-base bg-white md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0">
+            <li>
+            <a href="/index.html" class="block py-2 px-3 text-black bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0" aria-current="page">Home</a>
+            </li>
+            <li>
+            <a href="/pages/nosotros.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent ">Nosotros</a>
+            </li>
+             <li>
+            <a href="/pages/catalogo.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent ">Productos</a>
+            </li>
+            <li>
+            <a href="/pages/carrito.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent ">Carrito</a>
+            </li>
+            <li>
+            <a href="/pages/contactos.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent ">Registrarse</a>
+            </li>
+            <li>
+            <a href="#" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent ">Iniciar sesión</a>
+            </li>
+        </ul>
+        </div>
+    </div>
+    </nav>
+    <!-- carrucel -->
+
+    <body class="bg-gray-50 text-gray-800">
+
+
+    <section class="bg-white">
+    <div class="grid max-w-screen-xl px-4 py-16 mx-auto lg:grid-cols-12 gap-8 items-center">
+        
+        <!-- TEXTO -->
+        <div class="lg:col-span-7">
+            <h1 class="max-w-2xl mb-4 text-4xl font-extrabold tracking-tight leading-none md:text-5xl xl:text-6xl">
+                Todo lo que necesitas en un solo lugar
+            </h1>
+            <p class="max-w-2xl mb-6 font-light text-gray-500 md:text-lg lg:text-xl">
+                Somos una empresa enfocada en el desarrollo de soluciones tecnológicas innovadoras,
+                infraestructura para tu negocio, herramientas de productividad y mucho más.
+            </p>
+            <a href="#servicios"
+                class="inline-flex items-center justify-center px-5 py-3 text-base font-medium text-white rounded-lg bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:ring-blue-300">
+                Conoce nuestros servicios
+            </a>
+        </div>
+
+        <!-- IMAGEN -->
+        <div class="lg:col-span-5 flex justify-center">
+            <img 
+            src="https://images.pexels.com/photos/392018/pexels-photo-392018.jpeg"
+            alt="Imagen empresa"
+            class="rounded-lg shadow-lg max-w-sm h-auto"
+            />
+        </div>
+
+    </div>
+    </section>
+
+
+    <!-- SOBRE NOSOTROS -->
+    <section class="bg-gray-100 py-16">
+        <div class="max-w-screen-xl px-4 mx-auto text-center">
+        <h2 class="mb-4 text-3xl font-extrabold text-gray-900">
+            ¿Quiénes somos?
+        </h2>
+        <p class="max-w-3xl mx-auto text-gray-600 text-lg">
+
+            Nuestra empresa nace con el objetivo de ofrecer soluciones confiables,
+            seguras y escalables. Contamos con un equipo multidisciplinario comprometido
+            con la innovación, la calidad y la mejora continua. Equipo de calidad y hardware que tu empresa necesita.
+        </p>
+        </div>
+    </section>
+
+  <!-- VALORES -->
+  <section class="bg-white py-16">
+    <div class="max-w-screen-xl px-4 mx-auto">
+      <div class="grid gap-8 md:grid-cols-3 text-center">
+        
+        <div class="p-6 bg-gray-50 rounded-lg shadow">
+          <h3 class="mb-2 text-xl font-bold">Innovación</h3>
+          <p class="text-gray-600">
+            Implementamos tecnologías modernas para ofrecer soluciones eficientes
+            y adaptadas a cada necesidad.
+          </p>
+        </div>
+
+        <div class="p-6 bg-gray-50 rounded-lg shadow">
+          <h3 class="mb-2 text-xl font-bold">Compromiso</h3>
+          <p class="text-gray-600">
+            Trabajamos de la mano con nuestros clientes para garantizar resultados
+            confiables y sostenibles.
+          </p>
+        </div>
+
+        <div class="p-6 bg-gray-50 rounded-lg shadow">
+          <h3 class="mb-2 text-xl font-bold">Calidad</h3>
+          <p class="text-gray-600">
+            Aseguramos altos estándares en cada proyecto, cuidando cada detalle
+            del proceso.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="bg-gray-100 py-16">
+    <div class="max-w-screen-xl px-4 mx-auto">
+      <h2 class="mb-10 text-3xl font-extrabold text-center text-gray-900">
+        Nuestros Servicios
+      </h2>
+
+      <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+
+        <div class="p-6 bg-white rounded-lg shadow">
+          <h3 class="mb-2 text-xl font-semibold">Desarrollo Web</h3>
+          <p class="text-gray-600">
+            Diseño y desarrollo de aplicaciones web modernas, seguras y escalables.
+          </p>
+        </div>
+
+        <div class="p-6 bg-white rounded-lg shadow">
+          <h3 class="mb-2 text-xl font-semibold">Sistemas a Medida</h3>
+          <p class="text-gray-600">
+            Soluciones personalizadas que se adaptan a los procesos de tu empresa.
+          </p>
+        </div>
+
+        <div class="p-6 bg-white rounded-lg shadow">
+          <h3 class="mb-2 text-xl font-semibold">Hardware</h3>
+          <p class="text-gray-600">
+            Todos los implementos necesarios para facilitar el uso de herramientas tecnologicas.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</body>
+
+</body>
+
+</html>
